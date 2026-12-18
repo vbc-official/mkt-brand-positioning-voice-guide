@@ -1,0 +1,17 @@
+{
+  "name": "mkt-brand-positioning-voice-guide",
+  "displayName": "Xây dựng Định vị thương hiệu và Tài liệu Giọng văn (Brand Voice)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mkt-brand-positioning-voice-guide",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Xây dựng Định vị thương hiệu và Tài liệu Giọng văn (Brand Voice) - xác lập tuyên ngôn định vị thương hiệu, giá trị cốt lõi | AI Skill SEO & Thương hiệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mkt-brand-positioning-voice-guide cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mkt-brand-positioning-voice-guide"
+  ]
+}
